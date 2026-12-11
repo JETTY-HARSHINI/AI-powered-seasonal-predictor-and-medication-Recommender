@@ -1,0 +1,578 @@
+[
+  {
+    "Disease": "Flu",
+    "Medicines": ["Paracetamol", "Oseltamivir"],
+    "Remedies": ["Rest", "Drink warm fluids", "Paracetamol for fever"],
+    "Precautions": ["Wash hands frequently", "Avoid close contact", "Get vaccinated", "Rest well"]
+  },
+  {
+    "Disease": "Common Cold",
+    "Medicines": ["Antihistamines", "Nasal sprays"],
+    "Remedies": ["Steam inhalation", "Drink warm fluids", "Rest"],
+    "Precautions": ["Wash hands", "Avoid touching face", "Stay hydrated"]
+  },
+  {
+    "Disease": "Dengue",
+    "Medicines": ["Acetaminophen (Avoid Ibuprofen/Aspirin)"],
+    "Remedies": ["Drink plenty of fluids", "ORS", "Medical monitoring"],
+    "Precautions": ["Prevent mosquito bites", "Use mosquito nets", "Remove standing water"]
+  },
+  {
+    "Disease": "Malaria",
+    "Medicines": ["Chloroquine", "Artemisinin-based combination therapy (ACT)"],
+    "Remedies": ["Antimalarial medication", "Rest", "Hydration"],
+    "Precautions": ["Use mosquito nets", "Apply insect repellent", "Wear full sleeves"]
+  },
+  {
+    "Disease": "Typhoid",
+    "Medicines": ["Ciprofloxacin", "Azithromycin"],
+    "Remedies": ["Antibiotics", "Soft diet", "Plenty of fluids"],
+    "Precautions": ["Drink clean water", "Avoid street food", "Maintain food hygiene"]
+  },
+  {
+    "Disease": "Chikungunya",
+    "Medicines": ["NSAIDs (Naproxen, Ibuprofen)"],
+    "Remedies": ["Pain relievers", "Rest", "Hydration"],
+    "Precautions": ["Prevent mosquito bites", "Use mosquito repellent"]
+  },
+  {
+    "Disease": "COVID-19",
+    "Medicines": ["Remdesivir (for severe cases)", "Paxlovid"],
+    "Remedies": ["Isolation", "Rest", "Medical monitoring"],
+    "Precautions": ["Wear mask", "Wash hands", "Maintain social distancing"]
+  },
+  {
+    "Disease": "Asthma",
+    "Medicines": ["Salbutamol inhaler", "Corticosteroids"],
+    "Remedies": ["Inhaler medication", "Avoid triggers", "Breathing exercises"],
+    "Precautions": ["Avoid dust and smoke", "Use inhaler as prescribed"]
+  },
+  {
+    "Disease": "Bronchitis",
+    "Medicines": ["Guaifenesin", "Albuterol"],
+    "Remedies": ["Cough medicine", "Steam inhalation", "Rest"],
+    "Precautions": ["Avoid smoking", "Stay hydrated", "Avoid cold air"]
+  },
+  {
+    "Disease": "Pneumonia",
+    "Medicines": ["Amoxicillin", "Azithromycin"],
+    "Remedies": ["Antibiotics", "Rest", "Hydration"],
+    "Precautions": ["Get vaccinated", "Avoid smoking", "Maintain hygiene"]
+  },
+  {
+    "Disease": "Tuberculosis",
+    "Medicines": ["Isoniazid", "Rifampin", "Ethambutol"],
+    "Remedies": ["Long-term antibiotics", "Proper nutrition", "Rest"],
+    "Precautions": ["Cover mouth when coughing", "Complete medication course"]
+  },
+  {
+    "Disease": "Allergy",
+    "Medicines": ["Loratadine", "Cetirizine"],
+    "Remedies": ["Antihistamines", "Avoid allergens", "Nasal sprays"],
+    "Precautions": ["Avoid allergens", "Keep environment clean"]
+  },
+  {
+    "Disease": "Food Poisoning",
+    "Medicines": ["Bismuth subsalicylate", "Loperamide"],
+    "Remedies": ["ORS", "Rest", "Light foods"],
+    "Precautions": ["Eat fresh food", "Avoid contaminated food"]
+  },
+  {
+    "Disease": "Gastroenteritis",
+    "Medicines": ["Oral rehydration salts (ORS)", "Zinc supplements"],
+    "Remedies": ["ORS", "Hydration", "Rest"],
+    "Precautions": ["Wash hands", "Drink safe water"]
+  },
+  {
+    "Disease": "Migraine",
+    "Medicines": ["Sumatriptan", "Ibuprofen"],
+    "Remedies": ["Pain relievers", "Rest in dark room", "Avoid triggers"],
+    "Precautions": ["Avoid triggers", "Maintain regular sleep"]
+  },
+  {
+    "Disease": "Sinusitis",
+    "Medicines": ["Pseudoephedrine", "Fluticasone"],
+    "Remedies": ["Steam inhalation", "Nasal spray", "Pain relievers"],
+    "Precautions": ["Avoid cold exposure", "Maintain nasal hygiene"]
+  },
+  {
+    "Disease": "Chickenpox",
+    "Medicines": ["Acyclovir", "Calamine lotion"],
+    "Remedies": ["Calamine lotion", "Rest", "Antihistamines"],
+    "Precautions": ["Avoid contact with infected people", "Get vaccinated"]
+  },
+  {
+    "Disease": "Measles",
+    "Medicines": ["Vitamin A supplements", "Acetaminophen"],
+    "Remedies": ["Rest", "Vitamin A", "Hydration"],
+    "Precautions": ["Vaccination", "Avoid infected individuals"]
+  },
+  {
+    "Disease": "Mumps",
+    "Medicines": ["Ibuprofen", "Warm/cold packs for glands"],
+    "Remedies": ["Pain relievers", "Rest", "Hydration"],
+    "Precautions": ["Vaccination", "Avoid sharing utensils"]
+  },
+  {
+    "Disease": "Hepatitis A",
+    "Medicines": ["Supportive care", "Avoid alcohol/medications processed by liver"],
+    "Remedies": ["Rest", "Hydration", "Healthy diet"],
+    "Precautions": ["Drink clean water", "Maintain hygiene"]
+  },
+  {
+    "Disease": "Hepatitis B",
+    "Medicines": ["Tenofovir", "Entecavir"],
+    "Remedies": ["Antiviral medication", "Rest", "Regular monitoring"],
+    "Precautions": ["Vaccination", "Avoid sharing needles"]
+  },
+  {
+    "Disease": "Hepatitis C",
+    "Medicines": ["Sofosbuvir", "Velpatasvir"],
+    "Remedies": ["Antiviral medication", "Medical supervision"],
+    "Precautions": ["Avoid contaminated blood exposure"]
+  },
+  {
+    "Disease": "Diabetes",
+    "Medicines": ["Metformin", "Insulin"],
+    "Remedies": ["Insulin or medication", "Healthy diet", "Exercise"],
+    "Precautions": ["Maintain healthy diet", "Exercise regularly"]
+  },
+  {
+    "Disease": "Hypertension",
+    "Medicines": ["Amlodipine", "Lisinopril"],
+    "Remedies": ["Blood pressure medication", "Low salt diet"],
+    "Precautions": ["Reduce salt intake", "Exercise regularly"]
+  },
+  {
+    "Disease": "Anemia",
+    "Medicines": ["Iron supplements", "Vitamin B12 supplements"],
+    "Remedies": ["Iron supplements", "Iron rich diet"],
+    "Precautions": ["Eat iron rich foods", "Regular health checkups"]
+  },
+  {
+    "Disease": "Arthritis",
+    "Medicines": ["Methotrexate", "Naproxen"],
+    "Remedies": ["Anti-inflammatory drugs", "Exercise", "Physical therapy"],
+    "Precautions": ["Maintain healthy weight", "Regular exercise"]
+  },
+  {
+    "Disease": "Osteoporosis",
+    "Medicines": ["Alendronate", "Calcium/Vitamin D supplements"],
+    "Remedies": ["Calcium supplements", "Vitamin D", "Exercise"],
+    "Precautions": ["Calcium intake", "Weight-bearing exercise"]
+  },
+  {
+    "Disease": "Kidney Stones",
+    "Medicines": ["Tamsulosin", "Pain relievers"],
+    "Remedies": ["Pain relievers", "Drink water", "Medical treatment"],
+    "Precautions": ["Drink plenty of water", "Reduce salt"]
+  },
+  {
+    "Disease": "Urinary Infection",
+    "Medicines": ["Nitrofurantoin", "Ciprofloxacin"],
+    "Remedies": ["Antibiotics", "Drink water"],
+    "Precautions": ["Maintain hygiene", "Drink water frequently"]
+  },
+  {
+    "Disease": "Appendicitis",
+    "Medicines": ["Surgery (Appendectomy)", "Antibiotics"],
+    "Remedies": ["Surgical removal of appendix"],
+    "Precautions": ["Seek medical attention early"]
+  },
+  {
+    "Disease": "Gallstones",
+    "Medicines": ["Ursodeoxycholic acid", "Surgery (Cholecystectomy)"],
+    "Remedies": ["Medication or surgery", "Low fat diet"],
+    "Precautions": ["Avoid fatty foods", "Maintain healthy weight"]
+  },
+  {
+    "Disease": "Pancreatitis",
+    "Medicines": ["IV Fluids", "Pain management"],
+    "Remedies": ["Hospital treatment", "Fluid therapy"],
+    "Precautions": ["Avoid alcohol", "Eat low fat diet"]
+  },
+  {
+    "Disease": "Peptic Ulcer",
+    "Medicines": ["Omeprazole", "Clarithromycin"],
+    "Remedies": ["Antacid medication", "Avoid spicy food"],
+    "Precautions": ["Avoid spicy food", "Limit alcohol"]
+  },
+  {
+    "Disease": "Acid Reflux",
+    "Medicines": ["Antacids", "Pantoprazole"],
+    "Remedies": ["Antacids", "Smaller meals"],
+    "Precautions": ["Avoid large meals", "Limit caffeine"]
+  },
+  {
+    "Disease": "Constipation",
+    "Medicines": ["Bisacodyl", "Psyllium husk"],
+    "Remedies": ["Fiber foods", "Laxatives if needed"],
+    "Precautions": ["Eat fiber foods", "Drink water"]
+  },
+  {
+    "Disease": "Diarrhea",
+    "Medicines": ["Loperamide", "ORS"],
+    "Remedies": ["ORS", "Hydration"],
+    "Precautions": ["Drink ORS", "Maintain hygiene"]
+  },
+  {
+    "Disease": "Irritable Bowel Syndrome",
+    "Medicines": ["Dicyclomine", "Linaclotide"],
+    "Remedies": ["Diet control", "Stress management"],
+    "Precautions": ["Avoid trigger foods", "Manage stress"]
+  },
+  {
+    "Disease": "Celiac Disease",
+    "Medicines": ["Gluten-free diet (Main treatment)"],
+    "Remedies": ["Gluten-free diet"],
+    "Precautions": ["Avoid gluten foods"]
+  },
+  {
+    "Disease": "Crohn's Disease",
+    "Medicines": ["Infliximab", "Prednisone"],
+    "Remedies": ["Anti-inflammatory drugs"],
+    "Precautions": ["Healthy diet", "Regular medical checkups"]
+  },
+  {
+    "Disease": "Ulcerative Colitis",
+    "Medicines": ["Mesalamine", "Azathioprine"],
+    "Remedies": ["Medication", "Medical monitoring"],
+    "Precautions": ["Healthy diet", "Regular monitoring"]
+  },
+  {
+    "Disease": "Parkinson's Disease",
+    "Medicines": ["Levodopa", "Carbidopa"],
+    "Remedies": ["Dopamine medication", "Physical therapy"],
+    "Precautions": ["Regular exercise", "Medical follow up"]
+  },
+  {
+    "Disease": "Alzheimer's Disease",
+    "Medicines": ["Donepezil", "Memantine"],
+    "Remedies": ["Medication", "Cognitive therapy"],
+    "Precautions": ["Mental stimulation", "Healthy lifestyle"]
+  },
+  {
+    "Disease": "Epilepsy",
+    "Medicines": ["Valproate", "Levetiracetam"],
+    "Remedies": ["Anti-seizure medication"],
+    "Precautions": ["Take medication regularly", "Avoid triggers"]
+  },
+  {
+    "Disease": "Stroke",
+    "Medicines": ["Alteplase (within hours)", "Aspirin"],
+    "Remedies": ["Emergency medical care"],
+    "Precautions": ["Control blood pressure", "Healthy lifestyle"]
+  },
+  {
+    "Disease": "Multiple Sclerosis",
+    "Medicines": ["Interferon beta", "Glatiramer acetate"],
+    "Remedies": ["Immune therapy", "Physical therapy"],
+    "Precautions": ["Regular medical care", "Healthy lifestyle"]
+  },
+  {
+    "Disease": "Depression",
+    "Medicines": ["Sertraline", "Fluoxetine"],
+    "Remedies": ["Therapy", "Medication"],
+    "Precautions": ["Seek counseling", "Maintain social support"]
+  },
+  {
+    "Disease": "Anxiety",
+    "Medicines": ["Alprazolam", "Escitalopram"],
+    "Remedies": ["Therapy", "Relaxation techniques"],
+    "Precautions": ["Practice relaxation", "Regular exercise"]
+  },
+  {
+    "Disease": "Insomnia",
+    "Medicines": ["Zolpidem", "Melatonin"],
+    "Remedies": ["Sleep therapy", "Relaxation"],
+    "Precautions": ["Maintain sleep schedule", "Avoid caffeine at night"]
+  },
+  {
+    "Disease": "Obesity",
+    "Medicines": ["Orlistat", "Phentermine"],
+    "Remedies": ["Diet control", "Exercise"],
+    "Precautions": ["Balanced diet", "Regular exercise"]
+  },
+  {
+    "Disease": "Heat Stroke",
+    "Medicines": ["Cooling measures", "IV fluids"],
+    "Remedies": ["Cool body", "Drink fluids", "Medical care"],
+    "Precautions": ["Avoid sun exposure", "Drink water frequently"]
+  },
+  {
+    "Disease": "Heat Exhaustion",
+    "Medicines": ["Electrolytes", "Rest in cool place"],
+    "Remedies": ["Rest", "Hydration", "Cool environment"],
+    "Precautions": ["Stay hydrated", "Avoid extreme heat"]
+  },
+  {
+    "Disease": "Hypothermia",
+    "Medicines": ["Warming measures"],
+    "Remedies": ["Warming body", "Medical care"],
+    "Precautions": ["Wear warm clothing", "Avoid cold exposure"]
+  },
+  {
+    "Disease": "Lyme Disease",
+    "Medicines": ["Doxycycline", "Amoxicillin"],
+    "Remedies": ["Antibiotics"],
+    "Precautions": ["Use insect repellent", "Wear protective clothing"]
+  },
+  {
+    "Disease": "Rabies",
+    "Medicines": ["Rabies Vaccine", "HRIG"],
+    "Remedies": ["Rabies vaccine immediately"],
+    "Precautions": ["Avoid animal bites", "Vaccinate pets"]
+  },
+  {
+    "Disease": "Tetanus",
+    "Medicines": ["Tetanus Antitoxin", "Metronidazole"],
+    "Remedies": ["Tetanus injection", "Muscle relaxants"],
+    "Precautions": ["Get vaccinated", "Clean wounds immediately"]
+  },
+  {
+    "Disease": "Polio",
+    "Medicines": ["Supportive care", "Physical therapy"],
+    "Remedies": ["Supportive care", "Physical therapy"],
+    "Precautions": ["Vaccination", "Maintain hygiene"]
+  },
+  {
+    "Disease": "Leprosy",
+    "Medicines": ["Dapsone", "Rifampicin", "Clofazimine"],
+    "Remedies": ["Multidrug antibiotic therapy"],
+    "Precautions": ["Early diagnosis", "Complete treatment"]
+  },
+  {
+    "Disease": "Scabies",
+    "Medicines": ["Permethrin cream", "Ivermectin"],
+    "Remedies": ["Antiparasitic cream"],
+    "Precautions": ["Avoid sharing clothes", "Maintain hygiene"]
+  },
+  {
+    "Disease": "Ringworm",
+    "Medicines": ["Clotrimazole", "Terbinafine"],
+    "Remedies": ["Antifungal cream"],
+    "Precautions": ["Keep skin dry", "Avoid sharing towels"]
+  },
+  {
+    "Disease": "Psoriasis",
+    "Medicines": ["Topical Steroids", "Methotrexate"],
+    "Remedies": ["Topical medication"],
+    "Precautions": ["Moisturize skin", "Avoid skin injury"]
+  },
+  {
+    "Disease": "Eczema",
+    "Medicines": ["Hydrocortisone cream", "Antihistamines"],
+    "Remedies": ["Moisturizers", "Steroid creams"],
+    "Precautions": ["Use moisturizers", "Avoid irritants"]
+  },
+  {
+    "Disease": "Acne",
+    "Medicines": ["Benzoyl peroxide", "Salicylic acid"],
+    "Remedies": ["Topical creams", "Antibiotics"],
+    "Precautions": ["Maintain skin hygiene", "Avoid oily cosmetics"]
+  },
+  {
+    "Disease": "Glaucoma",
+    "Medicines": ["Latanoprost", "Timolol"],
+    "Remedies": ["Eye drops", "Surgery if needed"],
+    "Precautions": ["Regular eye checkups"]
+  },
+  {
+    "Disease": "Cataract",
+    "Medicines": ["Surgery (Phacoemulsification)"],
+    "Remedies": ["Surgery"],
+    "Precautions": ["Protect eyes from UV light"]
+  },
+  {
+    "Disease": "Conjunctivitis",
+    "Medicines": ["Antibiotic eye drops", "Artificial tears"],
+    "Remedies": ["Eye drops", "Eye hygiene"],
+    "Precautions": ["Avoid touching eyes", "Maintain eye hygiene"]
+  },
+  {
+    "Disease": "Otitis",
+    "Medicines": ["Amoxicillin", "Pain relievers"],
+    "Remedies": ["Antibiotics", "Pain relievers"],
+    "Precautions": ["Keep ears dry", "Avoid inserting objects in ear"]
+  },
+  {
+    "Disease": "Tonsillitis",
+    "Medicines": ["Penicillin", "Ibuprofen"],
+    "Remedies": ["Antibiotics", "Rest"],
+    "Precautions": ["Avoid cold drinks", "Maintain oral hygiene"]
+  },
+  {
+    "Disease": "Laryngitis",
+    "Medicines": ["Rest voice", "Hydration"],
+    "Remedies": ["Voice rest", "Hydration"],
+    "Precautions": ["Avoid overusing voice", "Stay hydrated"]
+  },
+  {
+    "Disease": "Pharyngitis",
+    "Medicines": ["Acetaminophen", "Gargling"],
+    "Remedies": ["Antibiotics", "Pain relievers"],
+    "Precautions": ["Wash hands", "Avoid infected people"]
+  },
+  {
+    "Disease": "Diphtheria",
+    "Medicines": ["Diphtheria Antitoxin", "Erythromycin"],
+    "Remedies": ["Antitoxin", "Antibiotics"],
+    "Precautions": ["Vaccination", "Avoid infected persons"]
+  },
+  {
+    "Disease": "Whooping Cough",
+    "Medicines": ["Azithromycin", "Cough suppressants"],
+    "Remedies": ["Antibiotics", "Rest"],
+    "Precautions": ["Vaccination", "Avoid close contact"]
+  },
+  {
+    "Disease": "Influenza",
+    "Medicines": ["Oseltamivir", "Paracetamol"],
+    "Remedies": ["Antiviral drugs", "Rest"],
+    "Precautions": ["Annual vaccination", "Hand hygiene"]
+  },
+  {
+    "Disease": "Norovirus",
+    "Medicines": ["ORS", "Anti-emetics"],
+    "Remedies": ["ORS", "Hydration"],
+    "Precautions": ["Wash hands", "Disinfect surfaces"]
+  },
+  {
+    "Disease": "Rotavirus",
+    "Medicines": ["ORS", "Zinc supplements"],
+    "Remedies": ["ORS", "Hydration"],
+    "Precautions": ["Vaccination", "Hand hygiene"]
+  },
+  {
+    "Disease": "Zika Virus",
+    "Medicines": ["Rest", "Hydration", "Acetaminophen"],
+    "Remedies": ["Rest", "Hydration"],
+    "Precautions": ["Prevent mosquito bites"]
+  },
+  {
+    "Disease": "Yellow Fever",
+    "Medicines": ["Supportive care", "Fluid replacement"],
+    "Remedies": ["Supportive treatment"],
+    "Precautions": ["Vaccination", "Use mosquito protection"]
+  },
+  {
+    "Disease": "West Nile Virus",
+    "Medicines": ["Pain relievers", "Supportive care"],
+    "Remedies": ["Rest", "Hydration"],
+    "Precautions": ["Use mosquito repellent"]
+  },
+  {
+    "Disease": "Ebola",
+    "Medicines": ["Inmazeb", "Ebanga"],
+    "Remedies": ["Hospital supportive care"],
+    "Precautions": ["Avoid infected individuals", "Follow health guidelines"]
+  },
+  {
+    "Disease": "Marburg Virus",
+    "Medicines": ["Supportive care", "Rehydration"],
+    "Remedies": ["Hospital supportive care"],
+    "Precautions": ["Avoid infected persons", "Use protective gear"]
+  },
+  {
+    "Disease": "Plague",
+    "Medicines": ["Gentamicin", "Doxycycline"],
+    "Remedies": ["Antibiotics"],
+    "Precautions": ["Avoid rodents", "Maintain sanitation"]
+  },
+  {
+    "Disease": "Cholera",
+    "Medicines": ["Doxycycline", "Azithromycin", "ORS"],
+    "Remedies": ["ORS", "IV fluids"],
+    "Precautions": ["Drink safe water", "Improve sanitation"]
+  },
+  {
+    "Disease": "Botulism",
+    "Medicines": ["Antitoxin"],
+    "Remedies": ["Antitoxin", "Hospital care"],
+    "Precautions": ["Avoid contaminated food", "Proper food storage"]
+  },
+  {
+    "Disease": "Anthrax",
+    "Medicines": ["Ciprofloxacin", "Doxycycline"],
+    "Remedies": ["Antibiotics"],
+    "Precautions": ["Avoid infected animals", "Use protective equipment"]
+  },
+  {
+    "Disease": "Leptospirosis",
+    "Medicines": ["Doxycycline", "Penicillin"],
+    "Remedies": ["Antibiotics"],
+    "Precautions": ["Avoid contaminated water", "Protective clothing"]
+  },
+  {
+    "Disease": "Brucellosis",
+    "Medicines": ["Doxycycline", "Rifampin"],
+    "Remedies": ["Antibiotics"],
+    "Precautions": ["Avoid unpasteurized dairy"]
+  },
+  {
+    "Disease": "Q Fever",
+    "Medicines": ["Doxycycline"],
+    "Remedies": ["Antibiotics"],
+    "Precautions": ["Avoid contact with infected animals"]
+  },
+  {
+    "Disease": "Tularemia",
+    "Medicines": ["Streptomycin", "Gentamicin"],
+    "Remedies": ["Antibiotics"],
+    "Precautions": ["Avoid insect bites", "Use protective clothing"]
+  },
+  {
+    "Disease": "Hantavirus",
+    "Medicines": ["Supportive care", "Oxygen therapy"],
+    "Remedies": ["Hospital supportive care"],
+    "Precautions": ["Avoid rodent exposure", "Maintain sanitation"]
+  },
+  {
+    "Disease": "SARS",
+    "Medicines": ["Antivirals", "Corticosteroids"],
+    "Remedies": ["Hospital care"],
+    "Precautions": ["Avoid close contact", "Use protective equipment"]
+  },
+  {
+    "Disease": "MERS",
+    "Medicines": ["Supportive care", "Oxygen therapy"],
+    "Remedies": ["Hospital care"],
+    "Precautions": ["Avoid contact with infected animals"]
+  },
+  {
+    "Disease": "Swine Flu",
+    "Medicines": ["Oseltamivir"],
+    "Remedies": ["Antiviral drugs"],
+    "Precautions": ["Vaccination", "Hand hygiene"]
+  },
+  {
+    "Disease": "Bird Flu",
+    "Medicines": ["Oseltamivir", "Zanamivir"],
+    "Remedies": ["Antiviral drugs"],
+    "Precautions": ["Avoid contact with infected birds"]
+  },
+  {
+    "Disease": "Seasonal Allergy",
+    "Medicines": ["Cetirizine", "Flonase"],
+    "Remedies": ["Antihistamines"],
+    "Precautions": ["Avoid pollen exposure", "Use masks"]
+  },
+  {
+    "Disease": "Motion Sickness",
+    "Medicines": ["Dimenhydrinate", "Scopolamine patch"],
+    "Remedies": ["Anti-nausea medication"],
+    "Precautions": ["Focus on horizon", "Avoid heavy meals"]
+  },
+  {
+    "Disease": "Altitude Sickness",
+    "Medicines": ["Acetazolamide", "Oxygen"],
+    "Remedies": ["Descend altitude", "Rest"],
+    "Precautions": ["Ascend slowly", "Stay hydrated"]
+  },
+  {
+    "Disease": "Dehydration",
+    "Medicines": ["ORS", "IV fluids"],
+    "Remedies": ["Drink water", "ORS"],
+    "Precautions": ["Drink adequate water", "Avoid excessive heat"]
+  }
+]
